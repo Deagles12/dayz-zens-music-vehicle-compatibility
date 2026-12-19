@@ -39,6 +39,6 @@ The published version was tested on DayZ PC 1.30. Vehicle testing verified casse
 
 ## License
 
-Original project files are available under the [MIT License](LICENSE). Files adapted from [Zenarchist's ZenMusic](https://github.com/ZenarchistCode/ZenMusic) carry an MPL-2.0 notice and are available under the [Mozilla Public License 2.0](LICENSES/MPL-2.0.txt). Third-party mods and music are distributed by their respective authors.
+Original project files are available under the [MITNC-1.0 License](LICENSE). Files adapted from [Zenarchist's ZenMusic](https://github.com/ZenarchistCode/ZenMusic) carry an MPL-2.0 notice and are available under the [Mozilla Public License 2.0](LICENSES/MPL-2.0.txt). Third-party mods and music are distributed by their respective authors.
 
 Use Conventional Commits for changes, for example `fix(vehicles): check the installed battery` or `docs: clarify legacy addon setup`.
